@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experiment 8 - Student Profile Cards</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f8;
+    }
+
+    .card-container {
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      min-height: 100vh;
+      padding: 20px;
+      border: 2px solid #222;
+      box-sizing: border-box;
+    }
+
+    .card {
+      background-color: #ffffff;
+      width: 240px;
+      padding: 24px 16px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .avatar {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      background-color: #007bff;
+      color: #ffffff;
+      font-size: 24px;
+      font-weight: bold;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+
+    .card h3 {
+      margin: 0 0 8px 0;
+      font-size: 18px;
+      color: #111;
+    }
+
+    .card p {
+      margin: 3px 0;
+      font-size: 14px;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <div class="card-container">
+    <div class="card">
+      <div class="avatar">JK</div>
+      <h3>Jeet Kumar</h3>
+      <p>B.Tech - CSE</p>
+      <p>Roll No: 21CS1007</p>
+      <p>1st Year</p>
+    </div>
+
+    <div class="card">
+      <div class="avatar">AR</div>
+      <h3>Asha Rani</h3>
+      <p>B.Tech - IT</p>
+      <p>Roll No: 21IT1012</p>
+      <p>1st Year</p>
+    </div>
+
+    <div class="card">
+      <div class="avatar">RK</div>
+      <h3>Rohit Kumar</h3>
+      <p>B.Tech - ECE</p>
+      <p>Roll No: 21EC1009</p>
+      <p>1st Year</p>
+    </div>
+    <footer>
+      <p style="text-align: center;">SHIVAM<br>AIML 5<br>2026B15310196</p>
+    </footer>
+  </div>
+</body>
+</html>

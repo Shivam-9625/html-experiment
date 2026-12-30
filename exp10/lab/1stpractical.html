@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEasy - Product</title>
+</head>
+
+<body>
+
+  <div class="page">
+
+    <header>ShopEasy</header>
+
+    <main>
+
+      <section class="product-card">
+
+        <!-- Shirt -->
+        <div class="shirt">
+          <div class="shirt-shape"></div>
+        </div>
+
+        <!-- Product Details -->
+        <div class="product-details">
+
+          <h2>Classic Cotton T-Shirt</h2>
+
+          <p class="description">
+            Soft, breathable cotton. Regular fit.
+            Available in multiple colors.
+          </p>
+
+          <!-- Price -->
+          <p class="price">
+            ₹799
+            <span class="old-price">₹1,199</span>
+          </p>
+
+          <!-- Star Rating -->
+          <div class="rating">
+            <span>★★★★</span><span class="half-star">★</span>
+          </div>
+
+          <p class="reviews">
+            4.5 / 5 | 120 Reviews
+          </p>
+
+          <button type="button">Add to Cart</button>
+
+        </div>
+
+      </section>
+
+    </main>
+
+  </div>
+
+  <!-- Student Details -->
+  <p class="student">
+    SHIVAM<br>
+    AIML 5<br>
+    2026B15310196
+  </p>
+
+</body>
+</html>
+
+
+<style>
+
+/* Body */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 20px;
+}
+
+/* Main Page */
+.page {
+  border: 2px solid #444;
+  padding: 20px;
+  min-height: 450px;
+}
+
+/* Header */
+header {
+  background-color: #292d36;
+  color: white;
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  padding: 12px;
+}
+
+/* Product Card */
+.product-card {
+  width: 650px;
+  margin: 30px auto;
+  padding: 15px;
+  border: 1px solid #ddd;
+  background-color: white;
+
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+
+/* Shirt Section */
+.shirt {
+  width: 250px;
+  height: 300px;
+  background-color: #f7f7f7;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  flex-shrink: 0;
+}
+
+/* Shirt Shape */
+.shirt-shape {
+  position: relative;
+  width: 150px;
+  height: 230px;
+  background-color: #006b4f;
+}
+
+.shirt-shape::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -45px;
+  width: 240px;
+  height: 65px;
+  background-color: #006b4f;
+
+  clip-path: polygon(
+    18% 0, 82% 0, 100% 45%,
+    82% 100%, 70% 75%,
+    30% 75%, 18% 100%, 0 45%
+  );
+}
+
+.shirt-shape::after {
+  content: "";
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 55px;
+  height: 25px;
+  background-color: #f7f7f7;
+  border-radius: 50%;
+}
+
+/* Product Details */
+.product-details {
+  flex: 1;
+}
+
+h2 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+/* Description */
+.description {
+  color: #666;
+  line-height: 1.4;
+}
+
+/* Price */
+.price {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 15px 0;
+}
+
+.old-price {
+  color: #888;
+  text-decoration: line-through;
+  font-weight: normal;
+  margin-left: 10px;
+}
+
+/* Star Rating */
+.rating {
+  font-size: 25px;
+  color: orange;
+}
+
+.half-star {
+  background: linear-gradient(
+    to right,
+    orange 50%,
+    #ccc 50%
+  );
+
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Reviews */
+.reviews {
+  color: #777;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  background-color: #0878df;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0564bd;
+}
+
+/* Student Details */
+.student {
+  text-align: center;
+  line-height: 1.5;
+}
+
+</style>

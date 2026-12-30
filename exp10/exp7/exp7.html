@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experiment 7 - Navigation Menu</title>
+  <style>
+    header {
+      display: block;
+      width: 100%;
+      background-color: #222;
+      color: #fff;
+      padding: 15px 20px;
+      box-sizing: border-box;
+    }
+
+    .nav-inline-block {
+      background-color: #f4f4f4;
+      padding: 10px 20px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .nav-inline-block a {
+      display: inline-block;
+      padding: 8px 14px;
+      margin-right: 6px;
+      text-decoration: none;
+      color: #1a56db;
+      font-weight: bold;
+    }
+
+    .nav-inline-block a:hover {
+      background-color: #e2e8f0;
+      border-radius: 4px;
+    }
+
+    .nav-float {
+      background-color: #333;
+      padding: 0 20px;
+    }
+
+    .nav-float a {
+      float: left;
+      display: block;
+      color: #fff;
+      padding: 12px 16px;
+      text-decoration: none;
+    }
+
+    .nav-float a:hover {
+      background-color: #555;
+    }
+
+    .clearfix {
+      clear: both;
+    }
+
+    .content {
+      padding: 25px 20px;
+      font-family: Arial, sans-serif;
+    }
+
+    .inline-note span {
+      display: inline;
+      background-color: #fff3cd;
+      padding: 2px 6px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h2>My Website Navigation</h2>
+  </header>
+
+  <nav class="nav-inline-block" aria-label="Primary Navigation">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <nav class="nav-float" aria-label="User Navigation">
+    <a href="#dashboard">Dashboard</a>
+    <a href="#profile">Profile</a>
+    <a href="#messages">Messages</a>
+    <a href="#logout">Logout</a>
+    <div class="clearfix"></div>
+  </nav>
+
+  <main class="content">
+    <p class="inline-note">
+      Layout demo: <span>block</span> for full-width sections,
+      <span>inline</span> for text highlights,
+      <span>inline-block</span> &amp; <span>float</span> for menus, and
+      <span>clear</span> to stop float wrap.
+    </p>
+  </main>
+<p>SHIVAM<br>AIML 5<br>2026B15310196</p>
+</body>
+</html>
